@@ -1,0 +1,15 @@
+{
+  "name": "@applyflow/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./constants/application.js": "./constants/application.js",
+    "./validators/auth.js": "./validators/auth.js",
+    "./validators/application.js": "./validators/application.js",
+    "./utils/date.js": "./utils/date.js"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  }
+}
